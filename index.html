@@ -3,15 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NovaTech</title>
+    <title>DigitalTech</title>
     <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        .card{
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .btn:hover{
+            transform: scale(1.05);
+        }
+    </style>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark"></nav>
 <div class="container text-center">
-    <span class="navbar-brand fw-bold">NovaTech</span>
+    <span class="navbar-brand fw-bold">DigitalTech</span>
 </div>
 
 <div class="bg-dark text-white text-center py-5">
@@ -22,7 +35,7 @@
         </p>
 
         <div class="mt-4"></div>
-        <button class="btn btn-primary btn-lg me-2">Inizia Ora</button>
+        <a href="#login" class="btn btn-outline-light btn-lg">Inizia Ora</a>
         <button class="btn btn-outline-light btn-lg">Scopri di più</button>
     </div>
 </div>
@@ -72,15 +85,70 @@
 
 <div class="bg-light py-5">
     <div class="container text-center">
-        <h3 class="fw-bold">Perché scegliere NovaTech?</h3>
+        <h3 class="fw-bold">Perché scegliere DigitalTech?</h3>
         <p class="tetxt-muted mt-3">
             Tecnologia, creatività e risultati concreti per il tuo successo digitale.
         </p>
     </div>
 </div>
 
+<section id="login" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Accedi o registrati</h2>
+
+        <div class="row">
+
+            <!-- LOGIN -->
+            <div class="col-12 col-md-6 mb-4">
+                <div class="card shadow p-4 border-0 h-100">
+                    <h4 class="mb-3 text-center">Login</h4>
+
+                    <form>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email">
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="password" class="form-control" placeholder="Password">
+                        </div>
+
+                        <button class="btn btn-primary w-100">Accedi</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- REGISTRAZIONE -->
+            <div class="col-12 col-md-6 mb-4">
+                <div class="card shadow p-4 border-0 h-100">
+                    <h4 class="mb-3 text-center">Registrati</h4>
+
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nome">
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email">
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="password" class="form-control" placeholder="Password">
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="password" class="form-control" placeholder="Conferma Password">
+                        </div>
+
+                        <button class="btn btn-outline-primary w-100">Registrati</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <footer class="bg-dark text-white text-center p-3">
-    <p class="mb-0">© 2026 NovaTech. Tutti i diritti riservati.</p>
+    <p class="mb-0">© 2026 DigitalTech. Tutti i diritti riservati.</p>
 </footer>
 
 <!<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
